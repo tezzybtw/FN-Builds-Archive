@@ -25,6 +25,7 @@
 | Builds | CL | Size | Downloads |
 |--|--|--|--|
 | `3.1` | `3915963` | `12.21 GB Zipped` & `21.55 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/547daa60-0de3-43b4-b79e-6784507e80ee/build) |
+| `7.00` | `4629139` | `17.56 GB Zipped` & `37.37 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/ad4b7958-db0b-471e-b223-307451d14759/build) |
 
 # Credits
 [`FortForge`](https://fortforge.co.uk/builds) -> Most Of Builds
