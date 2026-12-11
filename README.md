@@ -26,6 +26,7 @@
 |--|--|--|--|
 | `3.1` | `3915963` | `12.21 GB Zipped` & `21.55 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/547daa60-0de3-43b4-b79e-6784507e80ee/build) |
 | `7.00` | `4629139` | `17.56 GB Zipped` & `37.37 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/ad4b7958-db0b-471e-b223-307451d14759/build) |
+| `13.40` | `14190742` | `48.40 GB Zipped` & `96.90 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/b4a01923-edca-4590-811e-e3a50168c3e7/build) |
 
 # Credits
 [`FortForge`](https://fortforge.co.uk/builds) -> Most Of Builds
