@@ -24,6 +24,12 @@
 | `17.50 Dumped Build` | `17328477` | `4.26.1` | `29.76 GB Zipped` & `99.29 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/4405efb2-75dd-40e0-9752-78bd0333dc56/build) |
 | `42.20` | `58011042` | `6.0` | `61.37 GB Zipped` & `253.64 GB UnZipped` | [`Download`](https://fortforge.co.uk/download/42.20-CL-58011042-ps5/build) |
 
+### Switch
+| Builds | CL | Engine | Size | Downloads |
+|--|--|--|--|--|
+| `4.4.2` | ` ` | `4.20` | `2.19 GB Zipped` | [`Download`](https://fortforge.co.uk/download/dd92386d-3e21-447c-a231-ed9562b261bb/build) |
+| `4.5` | ` ` | ` ` | `2.61 GB Zipped` | [`Download`](https://fortforge.co.uk/download/94aacf46-65e1-41eb-a2a5-45d9457d4e07/build) |
+
 ### Mac
 | Builds | CL | Size | Downloads |
 |--|--|--|--|
