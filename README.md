@@ -42,6 +42,12 @@
 | `8.30.1` | ` ` | `4.23` | `4.59 GB Zipped` | [`Download`](https://fortforge.co.uk/download/7821a8bd-d646-4e42-9958-602eb77e2007/build) |
 | `8.50` | ` ` | `4.23` | `4.72 GB Zipped` | [`Download`](https://fortforge.co.uk/download/4f1d5560-f5e8-4a8d-a1d0-e9bbfb88ca48/build) |
 | `8.51` | ` ` | `4.23` | `4.72 GB Zipped` | [`Download`](https://fortforge.co.uk/download/83d9e3a4-2467-446b-982d-78a1d48c74d7/build) |
+| `9.00` | ` ` | `4.23` | `5.02 GB Zipped` | [`Download`](https://fortforge.co.uk/download/fa0aec4f-3ecb-49e9-ae90-45727879920a/build) |
+| `9.10` | ` ` | `4.23` | `5.25 GB Zipped` | [`Download`](https://fortforge.co.uk/download/89dae620-9979-4be4-bbd4-fb3c0c032050/build) |
+| `9.20` | ` ` | `4.23` | `5.46 GB Zipped` | [`Download`](https://fortforge.co.uk/download/760b0757-e205-40db-8adf-20818700164a/build) |
+| `9.30.1` | ` ` | `4.23` | `5.73 GB Zipped` | [`Download`](https://fortforge.co.uk/download/78b8a9b2-70ed-4ad4-9f32-b0ff8be10780/build) |
+| `9.40` | ` ` | `4.23` | `5.93 GB Zipped` | [`Download`](https://fortforge.co.uk/download/03a09e84-d064-4785-bd68-107765119a95/build) |
+| `9.41` | ` ` | `4.23` | `5.93 GB Zipped` | [`Download`](https://fortforge.co.uk/download/402cb06f-5168-47c7-a1c1-1048c0f76ed8/build) |
 
 ### Mac
 | Builds | CL | Size | Downloads |
